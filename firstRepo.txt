@@ -1,0 +1,3 @@
+name = Darshan Ambekar
+college = JSPM UNIVERSITY
+course = BTech CSE (AI/ML)
